@@ -1,0 +1,244 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+ 
+}
+
+
+
+
+
+
+
+
+.navbar {
+  background-color: orange;
+  padding: 8px165px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+
+.navbarlogo, 
+.navbarlogo img {
+  height: auto;
+  width: 120px;
+  display: block;
+}
+
+
+
+
+
+
+
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  background-color: orange;
+  padding: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  gap:15px;
+}
+
+
+
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: center;
+  }
+  
+  nav ul {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+
+
+
+nav a {
+  text-decoration: none;
+  color: royalblue;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+nav a:hover {
+  color: white
+}
+
+.image-container {
+  width: 100%;
+  padding: 20px 0; 
+}
+
+.image-wrapper {
+position: relative;
+max-width: 1100px;
+width: 90%;
+margin: 0 auto;
+}
+
+.centered-img {
+  display: block;           
+  width: 100%;           
+  height: auto;         
+  border-radius: 8px;  
+ }
+
+
+  .centered-heading {
+    position: absolute;
+    width: 90%;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%, -50%);
+    margin: 0;
+    color: white;
+    text-align: center;
+    text-shadow:  2px 2px 4px rgba(0, 0, 0.7);
+  }
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  /* Makes the page glide smoothly instead of snapping instantly */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Makes each section fill the full height of the viewer's screen */
+section {
+  min-height: 100vh; 
+  padding: 80px 20px 20px; /* Top padding prevents a fixed navbar from covering your headings */
+}
+
+/* Optional: Keeps your navbar stuck to the top of the screen while scrolling */
+header {
+  position: fixed;
+  top: 0;
+  background-color: white;
+  z-index: 1000;
+}
+
+
+.column-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.column {
+  flex: 1 1 300px;
+  max-width: 450px;
+  text-align: left;
+}
+
+.allstar-image {
+  flex: 1;
+  text-align: center;
+}
+
+.allstar-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.pickupbasketball-image {
+  flex: 1;
+  text-align: center;
+}
+
+.pickupbasketball-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.offense-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.image-gallery img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.image-gallery2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.image-gallery2 img {
+   width: 350px;
+  height: 300px;
+  object-fit: cover;
+  object-position: top;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+h2 {
+  
+  font-family: "Anton", sans-serif;
+  font-weight: bolder;
+  font-style: normal;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+p {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
